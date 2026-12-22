@@ -25,6 +25,10 @@ Use the product behaviors, sample records, query patterns, current schema, data 
 - Test the model with at least one create, update, deletion, and important read example.
 - Treat indexes as workload hypotheses with write cost, not as decoration on every foreign key.
 
+## Safety rule
+
+Do not encode an uncertain business rule as a database constraint until the owner confirms the invariant and existing data is checked.
+
 ## Output and connections
 
 No live database is required for design. A Render Postgres connection, when available in the host app, can supply the current schema after the user selects the project and grants read access; other database connections can serve the same role. Do not inspect production data unnecessarily. In chat, work from sample data and DDL. Do not execute DDL or migrations as part of a design-only request.

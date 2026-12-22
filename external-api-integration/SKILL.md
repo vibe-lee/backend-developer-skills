@@ -25,6 +25,10 @@ Use provider documentation, authentication method, request and response examples
 - Define behavior for provider timeouts, rate limits, malformed responses, and webhook duplicates when applicable.
 - Keep provider-specific field mapping and version assumptions explicit so contract drift can be detected.
 
+## Safety rule
+
+Do not exercise money-moving, message-sending, or data-changing provider calls with real customer data while merely testing an integration.
+
 ## Output and connections
 
 Provider access is needed for live calls; configure it through the host app or project environment, never the skill folder. Without access, implement against verified public docs and mock fixtures or draft an integration plan. In plain chat, request the provider and target operation before inventing an endpoint.

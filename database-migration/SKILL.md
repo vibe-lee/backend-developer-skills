@@ -25,6 +25,10 @@ Use the current schema, desired data shape, database engine and migration framew
 - Estimate lock or backfill risk from table size and engine behavior; make long-running work resumable where required.
 - Define a verification query or invariant and a recovery path for partial completion before scheduling execution.
 
+## Safety rule
+
+Do not run production DDL, backfills, or destructive statements from a planning request; require a reviewed sequence and recovery path.
+
 ## Output and connections
 
 Return the sequence, application coordination, verification queries or checks, and recovery plan. Database access is needed only for execution; configure it through existing project secrets or connections, never the skill folder. In plain chat, draft a plan from the supplied schema. Do not run production migrations or destructive statements without authorization.

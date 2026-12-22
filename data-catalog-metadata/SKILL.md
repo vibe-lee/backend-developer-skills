@@ -25,6 +25,10 @@ Dataset schema, sample non-sensitive records, producer and consumer jobs, existi
 - Do not publish sample personal data or credential-bearing connection details in catalog documentation.
 - Distinguish measured freshness and quality from a stated service target.
 
+## Safety rule
+
+Do not publish personal records, secrets, or unverified ownership in catalog examples or descriptions.
+
 ## Output and connections
 
 Return a catalog-ready dataset description, field dictionary, lineage sketch, ownership and quality gaps. A catalog or warehouse connection is optional; use schema and pipeline files or pasted records without one. Use [W3C DCAT](https://www.w3.org/TR/vocab-dcat-3/) when interoperability with catalog standards matters.

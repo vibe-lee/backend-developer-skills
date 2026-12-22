@@ -25,6 +25,10 @@ Use the business behavior, current modules, data ownership, request and event fl
 - For each cross-boundary call, state timeout, retry, duplicate, and partial-failure behavior only to the extent the workload requires.
 - Show how the proposed boundary can be introduced from the current code without an all-at-once rewrite.
 
+## Safety rule
+
+Do not split an invariant across services without defining transaction, duplicate, and partial-failure behavior.
+
 ## Output and connections
 
 Return a responsibility map, interface sketch, data flow, failure behavior, and tradeoffs. No external service is required; repository read access helps. In chat, design from supplied architecture and mark unverified assumptions. Do not deploy or split a live service as part of a design request.

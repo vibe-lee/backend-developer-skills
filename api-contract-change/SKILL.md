@@ -25,6 +25,10 @@ Use the proposed change, current schema or handler, known clients, versioning po
 - Treat client generation, examples, docs, and contract tests as one change surface; identify the source of truth.
 - If consumers cannot be enumerated, present the compatibility assumption and a migration path before removing behavior.
 
+## Safety rule
+
+Treat consumer-visible changes as potentially breaking until known and unknown consumers, rollout order, and error behavior have been assessed.
+
 ## Output and connections
 
 Return a contract diff, compatibility decision, changed artifacts, and verification. No external service is required. In plain chat, draft the contract and migration plan from supplied material. Never invent endpoint names, client behavior, or a vendor API.

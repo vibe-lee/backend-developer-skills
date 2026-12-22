@@ -25,6 +25,10 @@ Use the exact query and parameters, database engine and version, schema, relevan
 - Check result equivalence, parameter sensitivity, and ordering before accepting a faster query.
 - State whether timings came from production, staging, or a local copy; avoid generalizing from unlike workloads.
 
+## Safety rule
+
+Treat production query experiments as operational changes: confirm cost and statement behavior before using measured execution or new indexes.
+
 ## Output and connections
 
 Read-only schema and plan access helps; connect Render Postgres or the user's database provider in the host app when available. Never run expensive `EXPLAIN ANALYZE`, DDL, or writes on production without authorization. In chat, analyze pasted SQL, schema, and plans, and label estimates as unmeasured. For PostgreSQL, consult its current [EXPLAIN documentation](https://www.postgresql.org/docs/current/sql-explain.htm); do not apply PostgreSQL syntax to other engines.

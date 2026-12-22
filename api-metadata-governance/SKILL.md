@@ -25,6 +25,10 @@ API specifications or route definitions, service inventory, repository ownership
 - A deprecated label needs a supported timeline and migration path; do not invent either.
 - An API catalog entry is not proof that a route is deployed or supported.
 
+## Safety rule
+
+Do not assign ownership, support status, or deprecation dates from a guess or the last commit alone.
+
 ## Output and connections
 
 Return an API inventory delta with verified owners, lifecycle, versions, audiences, gaps, and proposed updates. A catalog, GitHub, or API gateway connection is optional; use repository files and supplied records without it. Use the project’s [OpenAPI documents](https://spec.openapis.org/oas/) as contract evidence when present.

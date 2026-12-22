@@ -26,6 +26,14 @@
 | [sql-query-tuning](sql-query-tuning/README.md) | Diagnose and improve slow SQL queries. |
 | [data-catalog-metadata](data-catalog-metadata/README.md) | Document dataset ownership, meaning, and lineage. |
 
+## Prompt and safety examples
+
+Every skill has an `examples.md` with requests that should and should not activate it. Skills involving live systems, sensitive data, external writes, or irreversible changes also include a concrete safety example and a matching rule in `SKILL.md`. These examples describe expected behavior; live client activation and output quality require separate testing.
+
+## Naming convention
+
+Skill folders use lowercase words separated by hyphens, and the `name` in `SKILL.md` matches the folder. Use `domain-job` when a platform or domain changes how the job is done, such as `terraform-plan-review`; use a short job name when the context is already clear, such as `code-review`. Treat published names as stable installation paths.
+
 ## Optional connections
 
 Repository access improves code-level results. Render Postgres or another database connection is optional for read-only schema and query inspection. Provider API access is optional for live integration tests. Use project secrets, never files in a skill folder.

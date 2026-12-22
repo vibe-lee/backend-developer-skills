@@ -25,6 +25,10 @@ Use the input format, business rules, current parser and framework, downstream c
 - Enforce resource-level authorization after parsing; valid input does not imply permission.
 - Test the same validation boundary through the public interface, not only a helper that callers can bypass.
 
+## Safety rule
+
+Validation is not authorization; verify that a valid request can affect only resources the caller may access.
+
 ## Output and connections
 
 No external service is required. In chat, provide a schema or validation routine from supplied rules and identify missing business decisions. Do not claim a particular library API without checking the project's installed version. Consult [OWASP's input validation guidance](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html) when security-sensitive details matter.

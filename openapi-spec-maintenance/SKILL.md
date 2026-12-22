@@ -25,6 +25,10 @@ Use the existing OpenAPI version, source file, server behavior, examples, genera
 - Check request and response examples against the schema and actual handler, including error responses.
 - Report both document validation and runtime contract evidence; one does not establish the other.
 
+## Safety rule
+
+Do not publish a contract that passes schema validation while differing from deployed request, response, or error behavior.
+
 ## Output and connections
 
 Local files are enough for an offline update. A live API or documentation service is optional and must be connected through the project or host app. In chat, return the changed YAML or JSON and mark unvalidated references. Recheck the [OpenAPI specification](https://spec.openapis.org/oas/) for version-specific rules; never silently upgrade the document's version.
